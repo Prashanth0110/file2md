@@ -1,0 +1,24 @@
+# Streamlit
+streamlit>=1.35.0
+
+# Core HTML conversion (always needed)
+beautifulsoup4>=4.12
+html2text>=2024.2
+
+# Office documents
+python-docx>=1.1
+python-pptx>=0.6
+openpyxl>=3.1
+
+# PDF
+pdfplumber>=0.11
+
+# OCR
+pytesseract>=0.3
+Pillow>=10.0
+
+# AI features (image descriptions + audio transcription)
+openai>=1.0
+
+# YouTube transcripts
+youtube-transcript-api>=0.6
